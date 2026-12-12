@@ -1,0 +1,24 @@
+# Vivado / FPGA
+*.bit
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.ip_user_files/
+*.xpr
+
+# Arduino / Processing build output
+build/
+*.elf
+*.hex
+
+# OS / editor
+.DS_Store
+Thumbs.db
+__MACOSX/
+.vscode/
+*.swp
